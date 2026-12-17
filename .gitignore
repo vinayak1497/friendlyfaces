@@ -1,0 +1,29 @@
+node_modules/
+.next/
+out/
+build/
+.env*.local
+.env
+!.env.example
+.shots/
+playwright-report/
+test-results/
+.playwright-mcp/
+docs/research/analysis/
+docs/research/sheets/
+*.log
+.DS_Store
+Thumbs.db
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Deployment
+/.vercel
+
+# Local source assets & working notes (not needed to build or run the site)
+/Assets/
+/Animation/
+/.github/modernize/
+/FINAL_REPORT.md
+/FINAL_HERO_REPORT.md
+/ff-current-hero.png

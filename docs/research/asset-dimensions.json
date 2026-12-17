@@ -1,0 +1,594 @@
+[
+  {
+    "path": "Assets\\Achievements\\BJP\\17910501626887745.jpg",
+    "w": 1260,
+    "h": 709,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 244691
+  },
+  {
+    "path": "Assets\\Achievements\\Blood Donation\\69c46e75-9208-4c11-8225-e939718b473f.webp",
+    "w": 864,
+    "h": 1152,
+    "format": "WEBP",
+    "mode": "RGB",
+    "bytes": 502708
+  },
+  {
+    "path": "Assets\\Achievements\\Blood Donation\\WhatsApp Image 2026-12-16 at 1.14.24 PM.jpeg",
+    "w": 4160,
+    "h": 3120,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 1320171
+  },
+  {
+    "path": "Assets\\Achievements\\Blood Donation\\WhatsApp Image 2026-12-16 at 11.49.38 AM.jpeg",
+    "w": 4096,
+    "h": 3072,
+    "format": "MPO",
+    "mode": "RGB",
+    "bytes": 2798702
+  },
+  {
+    "path": "Assets\\Achievements\\Newspaper\\Thane Vaibhav.png",
+    "w": 348,
+    "h": 315,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 132934
+  },
+  {
+    "path": "Assets\\Achievements\\Sainath Seva Samithi\\17874030932547274.webp",
+    "w": 1080,
+    "h": 1920,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 189549
+  },
+  {
+    "path": "Assets\\Achievements\\Sainath Seva Samithi\\17921970905816021.jpg",
+    "w": 1253,
+    "h": 705,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 262983
+  },
+  {
+    "path": "Assets\\Achievements\\Sainath Seva Samithi\\18023032213893349.jpg",
+    "w": 1260,
+    "h": 1575,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 372277
+  },
+  {
+    "path": "Assets\\Achievements\\Sainath Seva Samithi\\18023096155449392.jpg",
+    "w": 688,
+    "h": 860,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 124169
+  },
+  {
+    "path": "Assets\\Achievements\\Sandeep\\17927987154111250.webp",
+    "w": 1440,
+    "h": 810,
+    "format": "WEBP",
+    "mode": "RGB",
+    "bytes": 204116
+  },
+  {
+    "path": "Assets\\Images\\Events\\1st Blood Donation Camp\\25ad9f9f-ac0a-443f-8c55-707c56457b37-cleaned.png",
+    "w": 1184,
+    "h": 851,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 1876149
+  },
+  {
+    "path": "Assets\\Images\\Events\\1st Blood Donation Camp\\7b7432b7-9b15-4804-b68e-ee2d7ac2e86b-cleaned.png",
+    "w": 1397,
+    "h": 704,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 1904720
+  },
+  {
+    "path": "Assets\\Images\\Events\\1st Blood Donation Camp\\donot.png",
+    "w": 2650,
+    "h": 1536,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 7242630
+  },
+  {
+    "path": "Assets\\Images\\Events\\2nd Blood Donation Camp\\17873262854720534.webp",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 275801
+  },
+  {
+    "path": "Assets\\Images\\Events\\2nd Blood Donation Camp\\17930333648362719.webp",
+    "w": 768,
+    "h": 768,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 107755
+  },
+  {
+    "path": "Assets\\Images\\Events\\2nd Blood Donation Camp\\17974218349563065.webp",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 320295
+  },
+  {
+    "path": "Assets\\Images\\Events\\2nd Blood Donation Camp\\18009322690430801.webp",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 256647
+  },
+  {
+    "path": "Assets\\Images\\Events\\3rd Blood Donation Camp\\18003336823897950.jpg",
+    "w": 853,
+    "h": 1066,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 141408
+  },
+  {
+    "path": "Assets\\Images\\Events\\3rd Blood Donation Camp\\18043889602468673.jpg",
+    "w": 1080,
+    "h": 1350,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 310947
+  },
+  {
+    "path": "Assets\\Images\\Events\\3rd Blood Donation Camp\\IMG-20220710-WA0010.jpg",
+    "w": 750,
+    "h": 1000,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 140966
+  },
+  {
+    "path": "Assets\\Images\\Events\\3rd Blood Donation Camp\\IMG-20220710-WA0012.jpg",
+    "w": 750,
+    "h": 1000,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 118942
+  },
+  {
+    "path": "Assets\\Images\\Events\\3rd Blood Donation Camp\\IMG-20220710-WA0023.jpg",
+    "w": 1024,
+    "h": 768,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 162332
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 120509.png",
+    "w": 440,
+    "h": 252,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 182822
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 120707.jpg",
+    "w": 590,
+    "h": 330,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 74351
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 120707.png",
+    "w": 295,
+    "h": 165,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 105986
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 125802.png",
+    "w": 1082,
+    "h": 657,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 782655
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 125817.png",
+    "w": 1270,
+    "h": 576,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 732343
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 125904.png",
+    "w": 1142,
+    "h": 567,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 906205
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 125921.png",
+    "w": 1047,
+    "h": 696,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 897246
+  },
+  {
+    "path": "Assets\\Images\\Events\\Chiplun Flood Relief Camp\\Screenshot 2026-12-16 125948.png",
+    "w": 1235,
+    "h": 561,
+    "format": "PNG",
+    "mode": "RGBA",
+    "bytes": 1180578
+  },
+  {
+    "path": "Assets\\Images\\Events\\Corona Tribute\\WhatsApp Image 2026-12-16 at 12.28.07 PM (1).jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 284533
+  },
+  {
+    "path": "Assets\\Images\\Events\\Corona Tribute\\WhatsApp Image 2026-12-16 at 12.28.07 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 248168
+  },
+  {
+    "path": "Assets\\Images\\Events\\Corona Tribute\\WhatsApp Image 2026-12-16 at 12.28.08 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 276414
+  },
+  {
+    "path": "Assets\\Images\\Events\\Corona Tribute\\WhatsApp Image 2026-12-16 at 12.33.05 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 134091
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2025\\WhatsApp Image 2026-12-16 at 1.17.59 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 161446
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2025\\WhatsApp Image 2026-12-16 at 1.18.00 PM (1).jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 274730
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2025\\WhatsApp Image 2026-12-16 at 1.18.00 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 202258
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2025\\WhatsApp Image 2026-12-16 at 1.18.44 PM.jpeg",
+    "w": 1600,
+    "h": 1200,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 329649
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2025\\WhatsApp Image 2026-12-16 at 1.19.00 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 170582
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.34.32 PM (1).jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 170900
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.34.32 PM (2).jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 157714
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.34.32 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 198894
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.36.45 PM (1).jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 199294
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.36.45 PM.jpeg",
+    "w": 1600,
+    "h": 1200,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 165447
+  },
+  {
+    "path": "Assets\\Images\\Events\\Dashavatar 2026\\WhatsApp Image 2026-12-16 at 1.36.46 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 205351
+  },
+  {
+    "path": "Assets\\Images\\Events\\Isha Eye Checkup\\WhatsApp Image 2026-12-16 at 12.30.00 PM.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 1861090
+  },
+  {
+    "path": "Assets\\Images\\Events\\Isha Eye Checkup\\WhatsApp Image 2026-12-16 at 12.30.01 PM (1).jpeg",
+    "w": 929,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 120791
+  },
+  {
+    "path": "Assets\\Images\\Events\\Isha Eye Checkup\\WhatsApp Image 2026-12-16 at 12.30.01 PM (2).jpeg",
+    "w": 925,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 122480
+  },
+  {
+    "path": "Assets\\Images\\Events\\Isha Eye Checkup\\WhatsApp Image 2026-12-16 at 12.30.01 PM.jpeg",
+    "w": 913,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 93925
+  },
+  {
+    "path": "Assets\\Images\\Events\\Isha Eye Checkup\\WhatsApp Image 2026-12-16 at 12.30.02 PM.jpeg",
+    "w": 947,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 125484
+  },
+  {
+    "path": "Assets\\Images\\Events\\Navratri Social Outreach\\17910680228133339.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 154320
+  },
+  {
+    "path": "Assets\\Images\\Events\\Navratri Social Outreach\\17940951301617317.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 164013
+  },
+  {
+    "path": "Assets\\Images\\Events\\Navratri Social Outreach\\18235393288079922.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 208778
+  },
+  {
+    "path": "Assets\\Images\\Events\\Old Age Home Visit\\17900977262473919.webp",
+    "w": 1080,
+    "h": 1920,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 286389
+  },
+  {
+    "path": "Assets\\Images\\Events\\Old Age Home Visit\\17908416950217529.jpg",
+    "w": 750,
+    "h": 750,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 100272
+  },
+  {
+    "path": "Assets\\Images\\Events\\Old Age Home Visit\\17929621045752789.jpg",
+    "w": 719,
+    "h": 719,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 88602
+  },
+  {
+    "path": "Assets\\Images\\Events\\Old Age Home Visit\\18113663881256117.jpg",
+    "w": 720,
+    "h": 720,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 85848
+  },
+  {
+    "path": "Assets\\Images\\Events\\Raigad Killa Mahotsva\\WhatsApp Image 2026-12-16 at 1.40.32 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 368222
+  },
+  {
+    "path": "Assets\\Images\\Events\\Raigad Killa Mahotsva\\WhatsApp Image 2026-12-16 at 1.41.14 PM.jpeg",
+    "w": 1320,
+    "h": 878,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 130821
+  },
+  {
+    "path": "Assets\\Images\\Events\\Raigad Killa Mahotsva\\WhatsApp Image 2026-12-16 at PM.jpeg",
+    "w": 1600,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 327146
+  },
+  {
+    "path": "Assets\\Images\\Events\\Save sgnp\\WhatsApp Image 2026-12-16 at 1.49.40 PM (1).jpeg",
+    "w": 1071,
+    "h": 1428,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 328558
+  },
+  {
+    "path": "Assets\\Images\\Events\\Save sgnp\\WhatsApp Image 2026-12-16 at 1.49.40 PM.jpeg",
+    "w": 1071,
+    "h": 1428,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 315663
+  },
+  {
+    "path": "Assets\\Images\\Events\\Save sgnp\\WhatsApp Image 2026-12-16 at 1.49.41 PM (1).jpeg",
+    "w": 1600,
+    "h": 900,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 297970
+  },
+  {
+    "path": "Assets\\Images\\Events\\Save sgnp\\WhatsApp Image 2026-12-16 at 1.49.41 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 319575
+  },
+  {
+    "path": "Assets\\Images\\Events\\Save sgnp\\WhatsApp Image 2026-12-16 at 1.51.24 PM.jpeg",
+    "w": 1071,
+    "h": 1428,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 338725
+  },
+  {
+    "path": "Assets\\Images\\Events\\Shiv Janmotsav\\WhatsApp Image 2026-12-16 at 1.23.56 PM.jpeg",
+    "w": 1200,
+    "h": 1600,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 285481
+  },
+  {
+    "path": "Assets\\Images\\Events\\Shiv Janmotsav\\WhatsApp Image 2026-12-16 at 1.24.37 PM (1).jpeg",
+    "w": 1500,
+    "h": 1000,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 214541
+  },
+  {
+    "path": "Assets\\Images\\Events\\Shiv Janmotsav\\WhatsApp Image 2026-12-16 at 1.24.37 PM.jpeg",
+    "w": 1500,
+    "h": 1000,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 197390
+  },
+  {
+    "path": "Assets\\Images\\Events\\Shiv Janmotsav\\WhatsApp Image 2026-12-16 at 1.26.23 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 181595
+  },
+  {
+    "path": "Assets\\Images\\Events\\Shiv Janmotsav\\WhatsApp Image 2026-12-16 at 1.26.24 PM.jpeg",
+    "w": 960,
+    "h": 1280,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 97230
+  },
+  {
+    "path": "Assets\\Images\\Events\\Thane station Cleanliness drive\\IMG-20220424-WA0024.jpg",
+    "w": 1600,
+    "h": 1200,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 325837
+  },
+  {
+    "path": "Assets\\Images\\Events\\Tree Plantation Drive\\17856394871549671.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 182779
+  },
+  {
+    "path": "Assets\\Images\\Events\\Tree Plantation Drive\\17972976472387762.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 191145
+  },
+  {
+    "path": "Assets\\Images\\Events\\Tree Plantation Drive\\18227316127025201.jpg",
+    "w": 1440,
+    "h": 1440,
+    "format": "JPEG",
+    "mode": "RGB",
+    "bytes": 133844
+  }
+]

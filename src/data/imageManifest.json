@@ -1,0 +1,286 @@
+{
+ "assets/events/tree-plantation-drive/01.webp": {
+  "w": 828,
+  "h": 1440
+ },
+ "assets/events/tree-plantation-drive/02.webp": {
+  "w": 824,
+  "h": 1440
+ },
+ "assets/events/tree-plantation-drive/03.webp": {
+  "w": 1440,
+  "h": 1440
+ },
+ "assets/events/1st-blood-donation-camp/01.webp": {
+  "w": 1397,
+  "h": 704
+ },
+ "assets/events/1st-blood-donation-camp/02.webp": {
+  "w": 1184,
+  "h": 851
+ },
+ "assets/events/1st-blood-donation-camp/03.webp": {
+  "w": 1800,
+  "h": 1043
+ },
+ "assets/events/chiplun-flood-relief-camp/01.webp": {
+  "w": 1082,
+  "h": 657
+ },
+ "assets/events/chiplun-flood-relief-camp/02.webp": {
+  "w": 1142,
+  "h": 567
+ },
+ "assets/events/chiplun-flood-relief-camp/03.webp": {
+  "w": 1047,
+  "h": 696
+ },
+ "assets/events/chiplun-flood-relief-camp/04.webp": {
+  "w": 1235,
+  "h": 561
+ },
+ "assets/events/chiplun-flood-relief-camp/05.webp": {
+  "w": 1270,
+  "h": 576
+ },
+ "assets/events/chiplun-flood-relief-camp/06.webp": {
+  "w": 590,
+  "h": 330
+ },
+ "assets/events/navratri-social-outreach/01.webp": {
+  "w": 1365,
+  "h": 928
+ },
+ "assets/events/navratri-social-outreach/02.webp": {
+  "w": 1250,
+  "h": 1406
+ },
+ "assets/events/navratri-social-outreach/03.webp": {
+  "w": 1377,
+  "h": 907
+ },
+ "assets/events/corona-tribute/01.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/corona-tribute/02.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/corona-tribute/03.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/corona-tribute/04.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/old-age-home-visit/01.webp": {
+  "w": 720,
+  "h": 720
+ },
+ "assets/events/old-age-home-visit/02.webp": {
+  "w": 750,
+  "h": 750
+ },
+ "assets/events/old-age-home-visit/03.webp": {
+  "w": 719,
+  "h": 719
+ },
+ "assets/events/old-age-home-visit/04.webp": {
+  "w": 1012,
+  "h": 1800
+ },
+ "assets/events/2nd-blood-donation-camp/01.webp": {
+  "w": 768,
+  "h": 768
+ },
+ "assets/events/2nd-blood-donation-camp/02.webp": {
+  "w": 1440,
+  "h": 1440
+ },
+ "assets/events/2nd-blood-donation-camp/03.webp": {
+  "w": 1440,
+  "h": 1440
+ },
+ "assets/events/2nd-blood-donation-camp/04.webp": {
+  "w": 1440,
+  "h": 1440
+ },
+ "assets/events/thane-station-cleanliness-drive/01.webp": {
+  "w": 1600,
+  "h": 1200
+ },
+ "assets/events/3rd-blood-donation-camp/01.webp": {
+  "w": 1024,
+  "h": 768
+ },
+ "assets/events/3rd-blood-donation-camp/02.webp": {
+  "w": 1080,
+  "h": 1350
+ },
+ "assets/events/3rd-blood-donation-camp/03.webp": {
+  "w": 853,
+  "h": 1066
+ },
+ "assets/events/3rd-blood-donation-camp/04.webp": {
+  "w": 750,
+  "h": 1000
+ },
+ "assets/events/3rd-blood-donation-camp/05.webp": {
+  "w": 750,
+  "h": 1000
+ },
+ "assets/events/isha-eye-checkup/01.webp": {
+  "w": 1800,
+  "h": 1350
+ },
+ "assets/events/isha-eye-checkup/02.webp": {
+  "w": 925,
+  "h": 1600
+ },
+ "assets/events/isha-eye-checkup/03.webp": {
+  "w": 913,
+  "h": 1600
+ },
+ "assets/events/isha-eye-checkup/04.webp": {
+  "w": 929,
+  "h": 1600
+ },
+ "assets/events/isha-eye-checkup/05.webp": {
+  "w": 947,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2025/01.webp": {
+  "w": 1600,
+  "h": 1200
+ },
+ "assets/events/dashavatar-2025/02.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2025/03.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2025/04.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2025/05.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/shiv-janmotsav/01.webp": {
+  "w": 1500,
+  "h": 1000
+ },
+ "assets/events/shiv-janmotsav/02.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/shiv-janmotsav/03.webp": {
+  "w": 1500,
+  "h": 1000
+ },
+ "assets/events/shiv-janmotsav/04.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/shiv-janmotsav/05.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/save-sgnp/01.webp": {
+  "w": 1600,
+  "h": 900
+ },
+ "assets/events/save-sgnp/02.webp": {
+  "w": 1071,
+  "h": 1428
+ },
+ "assets/events/save-sgnp/03.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/save-sgnp/04.webp": {
+  "w": 1071,
+  "h": 1428
+ },
+ "assets/events/save-sgnp/05.webp": {
+  "w": 1071,
+  "h": 1428
+ },
+ "assets/events/raigad-killa-mahotsva/01.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/raigad-killa-mahotsva/02.webp": {
+  "w": 1320,
+  "h": 878
+ },
+ "assets/events/raigad-killa-mahotsva/03.webp": {
+  "w": 1600,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2026/01.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/dashavatar-2026/02.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/dashavatar-2026/03.webp": {
+  "w": 960,
+  "h": 1280
+ },
+ "assets/events/dashavatar-2026/04.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/events/dashavatar-2026/05.webp": {
+  "w": 1600,
+  "h": 1200
+ },
+ "assets/events/dashavatar-2026/06.webp": {
+  "w": 1200,
+  "h": 1600
+ },
+ "assets/achievements/wamanrao-thank-you-letter-2021.webp": {
+  "w": 864,
+  "h": 1152
+ },
+ "assets/achievements/wamanrao-certificate-2026.webp": {
+  "w": 1800,
+  "h": 1350
+ },
+ "assets/achievements/thane-vaibhav-july-2022.webp": {
+  "w": 696,
+  "h": 630
+ },
+ "assets/achievements/sainath-letter-2023.webp": {
+  "w": 1040,
+  "h": 1080
+ },
+ "assets/achievements/sainath-memento-2023.webp": {
+  "w": 1200,
+  "h": 1500
+ },
+ "assets/achievements/sainath-felicitation-2023.webp": {
+  "w": 1253,
+  "h": 705
+ },
+ "assets/achievements/sainath-group-2023.webp": {
+  "w": 688,
+  "h": 860
+ },
+ "assets/achievements/community-felicitation-2024.webp": {
+  "w": 1260,
+  "h": 709
+ },
+ "assets/achievements/community-felicitation-sandeep.webp": {
+  "w": 1440,
+  "h": 810
+ }
+}

@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Signature logo intro — flat 2D vector build on plain paper (~6s)
+   ========================================================================== */
+.intro {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--ff-offwhite);
+  color: var(--ff-ink);
+  overflow: hidden;
+  pointer-events: auto;
+  will-change: transform;
+}
+.intro.is-active {
+  display: flex;
+}
+/* Before hydration (or while the intro plays) the page behind stays hidden,
+   so the first paint is a clean paper field instead of a flash of the hero.
+   The inline boot script drops .intro-playing after 4.5s if React never boots. */
+html.intro-playing .site-header,
+html.intro-playing main,
+html.intro-playing footer {
+  visibility: hidden;
+}
+.intro__skip {
+  position: absolute;
+  top: clamp(16px, 2.4vw, 28px);
+  right: clamp(16px, 2.4vw, 28px);
+  z-index: 8;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 17px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(31, 34, 29, 0.24);
+  background: transparent;
+  color: var(--ff-ink);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-out);
+}
+.intro__skip svg {
+  width: 15px;
+  height: 15px;
+}
+.intro__skip:hover {
+  background: var(--ff-ink);
+  border-color: var(--ff-ink);
+  color: var(--ff-offwhite);
+  transform: translateY(-1px);
+}
+.intro__skip:focus-visible {
+  outline: 3px solid var(--ff-orange);
+  outline-offset: 3px;
+}
+.intro__center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(18px, 3.4vh, 36px);
+  width: 100%;
+  padding: 24px;
+  pointer-events: none;
+}
+.intro__art {
+  width: min(58vw, 46vh, 410px);
+  min-width: 210px;
+  aspect-ratio: 1;
+}
+.intro__art svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.intro__tag {
+  max-width: 90vw;
+  text-align: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.4rem, 1rem + 1.6vw, 2.2rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ff-ink);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.intro__progress {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(20px, 4vh, 40px);
+  width: min(240px, 52vw);
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(31, 34, 29, 0.12);
+  overflow: hidden;
+  transform: translateX(-50%);
+}
+.intro__progress-bar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--ff-ink);
+  transform-origin: 0 50%;
+}
+@media (max-width: 640px) {
+  .intro__art {
+    width: min(66vw, 36vh, 300px);
+  }
+  .intro__skip {
+    min-height: 42px;
+    padding: 0 14px;
+  }
+}
+
+/* ==========================================================================
+   Page transition curtain
+   ========================================================================== */
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  pointer-events: none;
+  visibility: hidden;
+}
+.page-transition[data-active="true"] {
+  visibility: visible;
+  pointer-events: auto;
+}
+.page-transition__panel {
+  position: absolute;
+  inset: 0;
+  transform: translateY(101%);
+  will-change: transform;
+}
+.page-transition__panel--green {
+  background: var(--ff-green);
+}
+.page-transition__panel--ink {
+  background: var(--ff-ink);
+  color: var(--ff-offwhite);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.page-transition__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  opacity: 0;
+  text-align: center;
+}
+.page-transition__inner span {
+  font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.4rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  max-width: 26ch;
+  line-height: 1.3;
+}
+.page-transition__mark {
+  width: clamp(84px, 12vw, 128px);
+  height: auto;
+}
+
+/* Small icon sizes for chrome */
+.mobile-menu__close svg { width: 21px; height: 21px; }
+.footer-brand__logo svg { width: 100%; height: auto; }
