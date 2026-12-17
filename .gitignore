@@ -27,6 +27,3 @@ tsconfig.tsbuildinfo
 /FINAL_REPORT.md
 /FINAL_HERO_REPORT.md
 /ff-current-hero.png
-
-.vercel
-.env*
