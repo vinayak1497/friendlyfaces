@@ -7,7 +7,7 @@ import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import { LogoMark } from "@/components/ui/Logo";
 import { FacebookIcon, InstagramIcon } from "@/components/ui/Icons";
 import { NAV, ORG } from "@/data/org";
-import { getLenis } from "@/lib/lenis";
+import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 
 function isActive(pathname: string, href: string) {
   const base = href.split("#")[0];
@@ -50,11 +50,7 @@ export default function SiteHeader() {
   /* Lock scroll, trap focus and support Escape while the menu is open */
   useEffect(() => {
     if (!menuOpen) return;
-    const lenis = getLenis();
-    // Own class (not .ff-locked) so releasing the menu can never unlock an
-    // in-flight page transition that shares body.ff-locked.
-    if (lenis) lenis.stop();
-    document.body.classList.add("ff-menu-open");
+    lockScroll("menu");
 
     const focusTimer = window.setTimeout(() => {
       firstMenuLinkRef.current?.focus({ preventScroll: true });
@@ -95,9 +91,7 @@ export default function SiteHeader() {
       window.clearTimeout(focusTimer);
       document.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("popstate", closeMenu);
-      document.body.classList.remove("ff-menu-open");
-      // Don't release the smooth-scroll lock owned by an in-flight page transition.
-      if (lenis && !document.body.classList.contains("ff-locked")) lenis.start();
+      unlockScroll("menu");
     };
   }, [menuOpen, closeMenu]);
 

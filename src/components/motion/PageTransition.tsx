@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { LogoMark } from "@/components/ui/Logo";
 import { getLenis } from "@/lib/lenis";
+import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 
 function jumpToHash(hash: string, smooth: boolean) {
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -75,8 +76,7 @@ export default function PageTransition() {
   }, []);
 
   const unlock = useCallback(() => {
-    document.body.classList.remove("ff-locked");
-    getLenis()?.start();
+    unlockScroll("transition");
   }, []);
 
   const finishReveal = useCallback(() => {
@@ -140,8 +140,7 @@ export default function PageTransition() {
 
       activeRef.current = true;
       setActive(true);
-      document.body.classList.add("ff-locked");
-      getLenis()?.stop();
+      lockScroll("transition");
       gsap.killTweensOf([ink, green, inner]);
       gsap.set([ink, green], { yPercent: 101 });
       gsap.set(inner, { opacity: 0, y: 22 });
@@ -207,7 +206,6 @@ export default function PageTransition() {
       revealTlRef.current?.kill();
       clearSafety();
       unlock();
-      document.body.classList.remove("ff-locked");
     };
   }, [clearSafety, unlock]);
 

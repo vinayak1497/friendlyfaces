@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Expand, X } from "lucide-react";
 import { ALL_EVIDENCE } from "@/data/achievements";
-import { getLenis } from "@/lib/lenis";
+import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 
 const VERIFIED = ALL_EVIDENCE.filter((item) => item.kind === "verified");
 const MOMENTS = ALL_EVIDENCE.filter((item) => item.kind === "moment");
@@ -20,6 +20,7 @@ export default function AchievementsGallery() {
   const dialogRef = useRef<HTMLDivElement>(null);
   const lastTrigger = useRef<HTMLElement | null>(null);
   const openedFromHash = useRef(false);
+  const isOpen = openIndex !== null;
   const active = openIndex !== null ? ALL_EVIDENCE[openIndex] : null;
 
   const openAt = useCallback((index: number) => {
@@ -54,8 +55,6 @@ export default function AchievementsGallery() {
       if (idx !== -1) {
         openedFromHash.current = true;
         setOpenIndex(idx);
-        document.body.classList.add("ff-locked");
-        getLenis()?.stop();
       }
     };
     const timer = window.setTimeout(syncFromHash, 120);
@@ -68,12 +67,8 @@ export default function AchievementsGallery() {
 
   /* Scroll lock, focus trap, keyboard controls, focus restore */
   useEffect(() => {
-    if (openIndex === null) return;
-    const lenis = getLenis();
-    const body = document.body;
-    const hadClass = body.classList.contains("ff-locked");
-    body.classList.add("ff-locked");
-    lenis?.stop();
+    if (!isOpen) return;
+    lockScroll("achievements-viewer");
     const focusTimer = window.setTimeout(() => closeRef.current?.focus({ preventScroll: true }), 50);
 
     const onKey = (event: KeyboardEvent) => {
@@ -118,10 +113,9 @@ export default function AchievementsGallery() {
     return () => {
       window.clearTimeout(focusTimer);
       document.removeEventListener("keydown", onKey);
-      if (!hadClass) body.classList.remove("ff-locked");
-      lenis?.start();
+      unlockScroll("achievements-viewer");
     };
-  }, [openIndex, close, step]);
+  }, [isOpen, close, step]);
 
   /* Restore focus after closing */
   const wasOpen = useRef(false);

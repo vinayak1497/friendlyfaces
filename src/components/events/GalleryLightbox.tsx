@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Expand, X } from "lucide-react";
 import type { GalleryImage } from "@/data/events";
-import { getLenis } from "@/lib/lenis";
+import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 
 type Props = {
   images: GalleryImage[];
@@ -21,6 +21,7 @@ export default function GalleryLightbox({ images, skipFirst = true, label = "Eve
   const dialogRef = useRef<HTMLDivElement>(null);
   const triggerRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const lastTrigger = useRef<number | null>(null);
+  const isOpen = openIndex !== null;
 
   const close = useCallback(() => {
     setOpenIndex(null);
@@ -38,12 +39,8 @@ export default function GalleryLightbox({ images, skipFirst = true, label = "Eve
 
   /* Scroll lock, keyboard controls, focus trap and focus restoration */
   useEffect(() => {
-    if (openIndex === null) return;
-    const lenis = getLenis();
-    const body = document.body;
-    const hadClass = body.classList.contains("ff-locked");
-    body.classList.add("ff-locked");
-    lenis?.stop();
+    if (!isOpen) return;
+    lockScroll("event-lightbox");
     const focusTimer = window.setTimeout(() => closeRef.current?.focus({ preventScroll: true }), 40);
 
     const onKey = (event: KeyboardEvent) => {
@@ -88,10 +85,9 @@ export default function GalleryLightbox({ images, skipFirst = true, label = "Eve
     return () => {
       window.clearTimeout(focusTimer);
       document.removeEventListener("keydown", onKey);
-      if (!hadClass) body.classList.remove("ff-locked");
-      lenis?.start();
+      unlockScroll("event-lightbox");
     };
-  }, [openIndex, close, step]);
+  }, [isOpen, close, step]);
 
   /* Restore focus to the thumbnail that opened the viewer */
   useEffect(() => {

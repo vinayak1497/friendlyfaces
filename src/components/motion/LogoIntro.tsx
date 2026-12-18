@@ -11,7 +11,7 @@ import {
   ORANGE_PATH,
   WORDMARK_PATHS,
 } from "@/data/logoPaths";
-import { getLenis } from "@/lib/lenis";
+import { lockScroll, unlockScroll } from "@/lib/scrollLock";
 
 /**
  * First-visit 6s logo build. The exact Friendly Faces geometry is assembled
@@ -42,8 +42,7 @@ export default function LogoIntro() {
     } catch {
       /* storage may be blocked — intro still plays */
     }
-    document.body.classList.add("ff-locked");
-    getLenis()?.stop();
+    lockScroll("intro");
     // The overlay is armed by the inline head script before hydration, so it can
     // only be switched on after reading that external DOM state.
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -73,10 +72,7 @@ export default function LogoIntro() {
       window.dispatchEvent(new Event("ff:intro:handoff"));
     };
 
-    const release = () => {
-      document.body.classList.remove("ff-locked");
-      getLenis()?.start();
-    };
+    const release = () => unlockScroll("intro");
 
     const finish = () => {
       if (finishedRef.current) return;
